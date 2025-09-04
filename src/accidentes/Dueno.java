@@ -66,6 +66,7 @@ public class Dueno {
             incidente.setDueno(this);
         }
     }
+    public ArrayList<Incidente> getIncidente() {return incidentes;}
 
     public String mostrarIncidentes() {
         StringBuilder sb = new StringBuilder();

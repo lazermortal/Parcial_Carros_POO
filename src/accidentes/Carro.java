@@ -52,14 +52,14 @@ public class Carro {
     public ArrayList<Comentario> getComentarios() { return comentarios; }
     public ArrayList<Dueno> getDuenos() { return duenos; }
 
-    // Métodos de ayuda
-    public void agregarComentario(String descripcion, Date fecha) {
-        Comentario c = new Comentario();
-        c.setDescripcion(descripcion);
-        c.setFechaComentario(fecha);
-        c.setCarro(this); // composición: comentario pertenece al carro
-        this.comentarios.add(c);
-    }
+    /* Métodos de ayuda
+    public void agregarComentario(String descripcion, String fecha) {
+        Comentario z = new Comentario();
+        z.setDescripcion(descripcion);
+        z.setFechaComentario(fecha);
+        z.setCarro(this); // composición: comentario pertenece al carro
+        this.comentarios.add(z);
+    }*/
 
     public void agregarComentario(Comentario comentario) {
         if (comentario == null) return;
